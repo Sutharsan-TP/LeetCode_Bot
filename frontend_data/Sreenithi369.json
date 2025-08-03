@@ -1,0 +1,306 @@
+{
+  "leetcode_id": "Sreenithi369",
+  "display_name": "Sreenithi 369",
+  "collected_at": "2025-08-02T10:12:57.488316",
+  "data": {
+    "full_profile": {
+      "username": "Sreenithi369",
+      "real_name": "Sreenithi R",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "%%",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 2.5,
+      "ranking": 141404,
+      "reputation": 0,
+      "easy_solved": 202,
+      "medium_solved": 283,
+      "hard_solved": 34,
+      "total_solved": 519,
+      "easy_submissions": 270,
+      "medium_submissions": 369,
+      "hard_submissions": 46,
+      "total_submissions": 685,
+      "easy_acceptance_rate": 74.81481481481481,
+      "medium_acceptance_rate": 76.69376693766937,
+      "hard_acceptance_rate": 73.91304347826086,
+      "overall_acceptance_rate": 75.76642335766424,
+      "easy_completion_rate": 22.799097065462753,
+      "medium_completion_rate": 14.981471678136579,
+      "hard_completion_rate": 3.9673278879813303,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 483,
+        "Java": 19,
+        "Python": 1,
+        "MySQL": 24,
+        "C": 3,
+        "Python3": 1
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "badges": [
+        {
+          "name": "50 Days Badge 2025",
+          "icon": "https://assets.leetcode.com/static_assets/others/lg2550.png",
+          "creation_date": "2025-05-15"
+        }
+      ],
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Advanced",
+      "total_solved": 519,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 202,
+          "total": 886,
+          "ratio": 38.921001926782274,
+          "completion": 22.799097065462753,
+          "acceptance_rate": 74.81481481481481
+        },
+        "medium": {
+          "solved": 283,
+          "total": 1889,
+          "ratio": 54.52793834296724,
+          "completion": 14.981471678136579,
+          "acceptance_rate": 76.69376693766937
+        },
+        "hard": {
+          "solved": 34,
+          "total": 857,
+          "ratio": 6.551059730250482,
+          "completion": 3.9673278879813303,
+          "acceptance_rate": 73.91304347826086
+        }
+      },
+      "overall_acceptance_rate": 75.76642335766424,
+      "strengths": {
+        "strengths": [
+          "Strong Easy problem foundation",
+          "Good Medium problem handling",
+          "Capable of Hard problems"
+        ],
+        "areas_to_improve": []
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Master Hard problems consistently",
+          "Optimize solution efficiency",
+          "Participate in contests regularly"
+        ],
+        "goal": "Solve 66 more Hard problems"
+      }
+    },
+    "heatmap": {
+      "2025-01-15": 40,
+      "2025-01-18": 30,
+      "2025-01-19": 35,
+      "2025-01-21": 23,
+      "2025-01-23": 29,
+      "2025-02-05": 4,
+      "2025-02-06": 8,
+      "2025-02-07": 8,
+      "2025-02-08": 6,
+      "2025-02-10": 4,
+      "2025-02-11": 8,
+      "2025-02-12": 1,
+      "2025-02-13": 12,
+      "2025-02-15": 1,
+      "2025-02-16": 11,
+      "2025-02-17": 3,
+      "2025-02-18": 1,
+      "2025-02-22": 11,
+      "2025-02-24": 1,
+      "2025-02-25": 5,
+      "2025-03-01": 21,
+      "2025-03-02": 48,
+      "2025-03-03": 2,
+      "2025-03-04": 8,
+      "2025-03-05": 6,
+      "2025-03-06": 3,
+      "2025-03-07": 2,
+      "2025-03-08": 3,
+      "2025-03-10": 1,
+      "2025-03-11": 2,
+      "2025-03-12": 1,
+      "2025-03-16": 16,
+      "2025-03-17": 1,
+      "2025-03-18": 1,
+      "2025-03-21": 1,
+      "2025-03-24": 1,
+      "2025-03-26": 1,
+      "2025-03-27": 1,
+      "2025-03-29": 5,
+      "2025-03-30": 7,
+      "2025-04-06": 1,
+      "2025-04-13": 4,
+      "2025-05-08": 2,
+      "2025-05-09": 22,
+      "2025-05-10": 12,
+      "2025-05-11": 10,
+      "2025-05-12": 9,
+      "2025-05-13": 9,
+      "2025-05-14": 12,
+      "2025-05-15": 10,
+      "2025-05-16": 20,
+      "2025-05-17": 9,
+      "2025-05-18": 43,
+      "2025-05-19": 16,
+      "2025-05-20": 3,
+      "2025-05-21": 3,
+      "2025-05-22": 7,
+      "2025-05-23": 2,
+      "2025-05-24": 4,
+      "2025-05-26": 1,
+      "2025-05-28": 1,
+      "2025-05-31": 2,
+      "2025-06-06": 1,
+      "2025-06-07": 2,
+      "2025-07-02": 2,
+      "2025-07-05": 2,
+      "2025-07-09": 2,
+      "2025-07-13": 4,
+      "2025-07-19": 2,
+      "2025-07-20": 2,
+      "2025-07-24": 1,
+      "2025-07-27": 8,
+      "2025-07-30": 1,
+      "2024-09-29": 2,
+      "2024-10-06": 3,
+      "2024-10-13": 3,
+      "2024-10-16": 1,
+      "2024-10-27": 2,
+      "2024-11-03": 2,
+      "2024-11-10": 3,
+      "2024-11-13": 1,
+      "2024-11-17": 1,
+      "2024-11-25": 1,
+      "2024-11-26": 4,
+      "2024-11-27": 10,
+      "2024-11-28": 4,
+      "2024-11-29": 26,
+      "2024-12-01": 1,
+      "2024-12-04": 10,
+      "2024-12-08": 1,
+      "2024-12-15": 1
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1717143575",
+        "title": "Nth Digit",
+        "titleSlug": "nth-digit",
+        "timestamp": "1753883022",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1717143575/"
+      },
+      {
+        "id": "1712810325",
+        "title": "Maximum Median Sum of Subsequences of Size 3",
+        "titleSlug": "maximum-median-sum-of-subsequences-of-size-3",
+        "timestamp": "1753586396",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1712810325/"
+      },
+      {
+        "id": "1709735443",
+        "title": "Find the Difference",
+        "titleSlug": "find-the-difference",
+        "timestamp": "1753363461",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1709735443/"
+      },
+      {
+        "id": "1704240307",
+        "title": "Check Divisibility by Digit Sum and Product",
+        "titleSlug": "check-divisibility-by-digit-sum-and-product",
+        "timestamp": "1752980906",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1704240307/"
+      },
+      {
+        "id": "1703684225",
+        "title": "Split Array by Prime Indices",
+        "titleSlug": "split-array-by-prime-indices",
+        "timestamp": "1752938264",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1703684225/"
+      },
+      {
+        "id": "1695877210",
+        "title": "Process String with Special Operations I",
+        "titleSlug": "process-string-with-special-operations-i",
+        "timestamp": "1752376863",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1695877210/"
+      },
+      {
+        "id": "1691508315",
+        "title": "Boats to Save People",
+        "titleSlug": "boats-to-save-people",
+        "timestamp": "1752035174",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1691508315/"
+      },
+      {
+        "id": "1691467539",
+        "title": "Kth Smallest Element in a Sorted Matrix",
+        "titleSlug": "kth-smallest-element-in-a-sorted-matrix",
+        "timestamp": "1752031984",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1691467539/"
+      },
+      {
+        "id": "1687361100",
+        "title": "Hexadecimal and Hexatrigesimal Conversion",
+        "titleSlug": "hexadecimal-and-hexatrigesimal-conversion",
+        "timestamp": "1751727859",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1687361100/"
+      },
+      {
+        "id": "1684023356",
+        "title": "Valid Palindrome",
+        "titleSlug": "valid-palindrome",
+        "timestamp": "1751470934",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1684023356/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "leetcode_id": "Barkavi_010",
+  "display_name": "Barkavi 010",
+  "collected_at": "2025-08-02T10:09:12.281919",
+  "data": {
+    "full_profile": {
+      "username": "barkavi_010",
+      "real_name": "barkavi_rajesh_006",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "%%",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 2.5,
+      "ranking": 211805,
+      "reputation": 0,
+      "easy_solved": 226,
+      "medium_solved": 186,
+      "hard_solved": 12,
+      "total_solved": 424,
+      "easy_submissions": 292,
+      "medium_submissions": 293,
+      "hard_submissions": 44,
+      "total_submissions": 629,
+      "easy_acceptance_rate": 77.3972602739726,
+      "medium_acceptance_rate": 63.48122866894198,
+      "hard_acceptance_rate": 27.27272727272727,
+      "overall_acceptance_rate": 67.40858505564388,
+      "easy_completion_rate": 25.5079006772009,
+      "medium_completion_rate": 9.846479618845951,
+      "hard_completion_rate": 1.4002333722287048,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 239,
+        "Java": 10,
+        "Python": 7,
+        "MySQL": 80,
+        "C": 2,
+        "JavaScript": 31,
+        "Python3": 60
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "badges": [
+        {
+          "name": "50 Days Badge 2025",
+          "icon": "https://assets.leetcode.com/static_assets/others/lg2550.png",
+          "creation_date": "2025-04-03"
+        }
+      ],
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Intermediate",
+      "total_solved": 424,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 226,
+          "total": 886,
+          "ratio": 53.301886792452834,
+          "completion": 25.5079006772009,
+          "acceptance_rate": 77.3972602739726
+        },
+        "medium": {
+          "solved": 186,
+          "total": 1889,
+          "ratio": 43.86792452830189,
+          "completion": 9.846479618845951,
+          "acceptance_rate": 63.48122866894198
+        },
+        "hard": {
+          "solved": 12,
+          "total": 857,
+          "ratio": 2.8301886792452833,
+          "completion": 1.4002333722287048,
+          "acceptance_rate": 27.27272727272727
+        }
+      },
+      "overall_acceptance_rate": 67.40858505564388,
+      "strengths": {
+        "strengths": [
+          "Strong Easy problem foundation",
+          "Good Medium problem handling",
+          "Capable of Hard problems"
+        ],
+        "areas_to_improve": []
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Strengthen Medium problem solving",
+          "Learn advanced algorithms (DP, Graphs)",
+          "Start attempting Hard problems"
+        ],
+        "goal": "Solve 0 more Medium problems"
+      }
+    },
+    "heatmap": {
+      "2025-01-10": 11,
+      "2025-01-11": 4,
+      "2025-01-15": 6,
+      "2025-01-16": 4,
+      "2025-01-18": 10,
+      "2025-01-20": 7,
+      "2025-01-22": 1,
+      "2025-01-23": 10,
+      "2025-01-26": 8,
+      "2025-01-27": 6,
+      "2025-01-28": 12,
+      "2025-01-29": 9,
+      "2025-01-30": 2,
+      "2025-02-02": 27,
+      "2025-02-04": 4,
+      "2025-02-05": 20,
+      "2025-02-06": 12,
+      "2025-02-07": 5,
+      "2025-02-08": 9,
+      "2025-02-09": 4,
+      "2025-02-10": 13,
+      "2025-02-11": 8,
+      "2025-02-12": 9,
+      "2025-02-13": 5,
+      "2025-02-14": 5,
+      "2025-02-15": 1,
+      "2025-02-16": 16,
+      "2025-02-17": 6,
+      "2025-02-18": 2,
+      "2025-02-20": 1,
+      "2025-03-02": 16,
+      "2025-03-03": 6,
+      "2025-03-04": 3,
+      "2025-03-05": 6,
+      "2025-03-06": 1,
+      "2025-03-08": 2,
+      "2025-03-09": 3,
+      "2025-03-12": 4,
+      "2025-03-17": 1,
+      "2025-03-18": 1,
+      "2025-03-19": 2,
+      "2025-03-20": 1,
+      "2025-03-21": 1,
+      "2025-03-24": 5,
+      "2025-03-25": 1,
+      "2025-03-26": 3,
+      "2025-03-29": 1,
+      "2025-04-01": 5,
+      "2025-04-02": 9,
+      "2025-04-03": 2,
+      "2025-04-06": 25,
+      "2025-04-18": 10,
+      "2025-04-20": 13,
+      "2025-05-11": 10,
+      "2025-05-12": 4,
+      "2025-05-13": 2,
+      "2025-05-17": 10,
+      "2025-05-18": 32,
+      "2025-05-20": 4,
+      "2025-05-29": 1,
+      "2025-06-07": 5,
+      "2025-06-17": 10,
+      "2025-06-20": 10,
+      "2025-06-21": 8,
+      "2025-06-22": 10,
+      "2025-06-23": 2,
+      "2025-06-24": 1,
+      "2025-07-05": 9,
+      "2025-07-06": 5,
+      "2025-07-09": 5,
+      "2025-07-13": 1,
+      "2025-07-14": 5,
+      "2025-07-15": 4,
+      "2025-07-17": 1,
+      "2025-07-18": 1,
+      "2024-09-29": 3,
+      "2024-10-02": 4,
+      "2024-10-03": 3,
+      "2024-10-06": 1,
+      "2024-10-08": 11,
+      "2024-10-20": 4,
+      "2024-11-04": 9,
+      "2024-11-05": 5,
+      "2024-11-10": 2,
+      "2024-11-12": 1,
+      "2024-11-13": 28,
+      "2024-11-15": 10,
+      "2024-11-20": 1,
+      "2024-11-25": 18,
+      "2024-11-26": 8,
+      "2024-11-27": 17,
+      "2024-12-02": 2,
+      "2024-12-08": 4
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1702251856",
+        "title": "Height Checker",
+        "titleSlug": "height-checker",
+        "timestamp": "1752830684",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1702251856/"
+      },
+      {
+        "id": "1701443037",
+        "title": "Check If a Word Occurs As a Prefix of Any Word in a Sentence",
+        "titleSlug": "check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence",
+        "timestamp": "1752766296",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1701443037/"
+      },
+      {
+        "id": "1698793520",
+        "title": "Repeated DNA Sequences",
+        "titleSlug": "repeated-dna-sequences",
+        "timestamp": "1752583785",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1698793520/"
+      },
+      {
+        "id": "1698777591",
+        "title": "Valid Word",
+        "titleSlug": "valid-word",
+        "timestamp": "1752582782",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1698777591/"
+      },
+      {
+        "id": "1698765600",
+        "title": "Minimum Moves to Equal Array Elements II",
+        "titleSlug": "minimum-moves-to-equal-array-elements-ii",
+        "timestamp": "1752582015",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1698765600/"
+      },
+      {
+        "id": "1698751171",
+        "title": "H-Index",
+        "titleSlug": "h-index",
+        "timestamp": "1752581049",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1698751171/"
+      },
+      {
+        "id": "1697743274",
+        "title": "Find All Duplicates in an Array",
+        "titleSlug": "find-all-duplicates-in-an-array",
+        "timestamp": "1752510553",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1697743274/"
+      },
+      {
+        "id": "1697704176",
+        "title": "Search in Rotated Sorted Array II",
+        "titleSlug": "search-in-rotated-sorted-array-ii",
+        "timestamp": "1752508652",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1697704176/"
+      },
+      {
+        "id": "1697676739",
+        "title": "Jump Game II",
+        "titleSlug": "jump-game-ii",
+        "timestamp": "1752507195",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1697676739/"
+      },
+      {
+        "id": "1696378981",
+        "title": "Construct String from Binary Tree",
+        "titleSlug": "construct-string-from-binary-tree",
+        "timestamp": "1752410987",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1696378981/"
+      }
+    ]
+  }
+}

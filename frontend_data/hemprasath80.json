@@ -1,0 +1,323 @@
+{
+  "leetcode_id": "hemprasath80",
+  "display_name": "Hemprasath 80",
+  "collected_at": "2025-08-02T10:09:44.861838",
+  "data": {
+    "full_profile": {
+      "username": "hemprasath80",
+      "real_name": "hemprasath80",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "India%Tamil Nadu%Panruti",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 2.5,
+      "ranking": 209014,
+      "reputation": 0,
+      "easy_solved": 317,
+      "medium_solved": 101,
+      "hard_solved": 9,
+      "total_solved": 427,
+      "easy_submissions": 697,
+      "medium_submissions": 436,
+      "hard_submissions": 55,
+      "total_submissions": 1188,
+      "easy_acceptance_rate": 45.48063127690101,
+      "medium_acceptance_rate": 23.165137614678898,
+      "hard_acceptance_rate": 16.363636363636363,
+      "overall_acceptance_rate": 35.94276094276094,
+      "easy_completion_rate": 35.77878103837472,
+      "medium_completion_rate": 5.346744309158285,
+      "hard_completion_rate": 1.0501750291715286,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 8,
+        "Java": 127,
+        "Python": 1,
+        "MySQL": 22,
+        "Python3": 281
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "badges": [
+        {
+          "name": "50 Days Badge 2025",
+          "icon": "https://assets.leetcode.com/static_assets/others/lg2550.png",
+          "creation_date": "2025-05-21"
+        }
+      ],
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Intermediate",
+      "total_solved": 427,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 317,
+          "total": 886,
+          "ratio": 74.23887587822014,
+          "completion": 35.77878103837472,
+          "acceptance_rate": 45.48063127690101
+        },
+        "medium": {
+          "solved": 101,
+          "total": 1889,
+          "ratio": 23.653395784543328,
+          "completion": 5.346744309158285,
+          "acceptance_rate": 23.165137614678898
+        },
+        "hard": {
+          "solved": 9,
+          "total": 857,
+          "ratio": 2.107728337236534,
+          "completion": 1.0501750291715286,
+          "acceptance_rate": 16.363636363636363
+        }
+      },
+      "overall_acceptance_rate": 35.94276094276094,
+      "strengths": {
+        "strengths": [
+          "Good Easy problem coverage"
+        ],
+        "areas_to_improve": [
+          "Basic problem-solving skills",
+          "Medium difficulty algorithms",
+          "Advanced problem-solving"
+        ]
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Strengthen Medium problem solving",
+          "Learn advanced algorithms (DP, Graphs)",
+          "Start attempting Hard problems"
+        ],
+        "goal": "Solve 49 more Medium problems"
+      }
+    },
+    "heatmap": {
+      "2025-01-29": 6,
+      "2025-01-30": 1,
+      "2025-01-31": 5,
+      "2025-02-01": 24,
+      "2025-02-03": 2,
+      "2025-02-05": 2,
+      "2025-02-06": 5,
+      "2025-02-07": 6,
+      "2025-02-08": 3,
+      "2025-02-10": 20,
+      "2025-02-12": 14,
+      "2025-02-13": 8,
+      "2025-02-14": 6,
+      "2025-02-17": 2,
+      "2025-02-18": 2,
+      "2025-02-21": 7,
+      "2025-02-22": 2,
+      "2025-02-23": 12,
+      "2025-02-24": 2,
+      "2025-02-25": 4,
+      "2025-03-02": 6,
+      "2025-03-03": 4,
+      "2025-03-04": 54,
+      "2025-03-05": 8,
+      "2025-03-06": 5,
+      "2025-03-07": 16,
+      "2025-03-08": 7,
+      "2025-03-09": 6,
+      "2025-03-10": 5,
+      "2025-03-11": 12,
+      "2025-03-12": 8,
+      "2025-03-16": 15,
+      "2025-03-17": 4,
+      "2025-03-18": 3,
+      "2025-03-20": 1,
+      "2025-03-21": 7,
+      "2025-03-23": 7,
+      "2025-03-24": 4,
+      "2025-03-25": 3,
+      "2025-03-26": 9,
+      "2025-03-27": 5,
+      "2025-03-28": 1,
+      "2025-04-01": 17,
+      "2025-04-06": 5,
+      "2025-04-13": 16,
+      "2025-04-20": 29,
+      "2025-05-11": 21,
+      "2025-05-19": 1,
+      "2025-05-20": 1,
+      "2025-05-21": 14,
+      "2025-05-22": 18,
+      "2025-05-23": 9,
+      "2025-05-24": 8,
+      "2025-05-25": 15,
+      "2025-05-26": 10,
+      "2025-05-27": 29,
+      "2025-05-28": 3,
+      "2025-05-30": 8,
+      "2025-05-31": 1,
+      "2025-06-01": 10,
+      "2025-06-02": 12,
+      "2025-06-06": 9,
+      "2025-06-07": 2,
+      "2025-06-08": 10,
+      "2025-06-14": 2,
+      "2025-06-15": 29,
+      "2025-06-19": 3,
+      "2025-06-22": 11,
+      "2025-06-29": 11,
+      "2025-07-05": 7,
+      "2025-07-06": 18,
+      "2025-07-09": 9,
+      "2025-07-13": 1,
+      "2025-07-19": 5,
+      "2025-07-20": 4,
+      "2025-07-23": 13,
+      "2025-07-27": 20,
+      "2025-07-30": 1,
+      "2025-07-31": 7,
+      "2024-09-02": 2,
+      "2024-09-29": 4,
+      "2024-10-06": 19,
+      "2024-10-13": 13,
+      "2024-10-27": 20,
+      "2024-11-03": 13,
+      "2024-11-08": 5,
+      "2024-11-09": 16,
+      "2024-11-10": 11,
+      "2024-11-13": 18,
+      "2024-11-14": 3,
+      "2024-11-15": 18,
+      "2024-11-16": 9,
+      "2024-11-19": 95,
+      "2024-11-20": 30,
+      "2024-11-21": 28,
+      "2024-11-22": 5,
+      "2024-11-24": 10,
+      "2024-11-25": 26,
+      "2024-11-26": 10,
+      "2024-11-27": 33,
+      "2024-11-28": 12,
+      "2024-11-29": 33,
+      "2024-12-02": 15,
+      "2024-12-03": 1,
+      "2024-12-04": 6,
+      "2024-12-05": 15,
+      "2024-12-06": 6
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1718273406",
+        "title": "Remove Duplicates from Sorted List II",
+        "titleSlug": "remove-duplicates-from-sorted-list-ii",
+        "timestamp": "1753963027",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1718273406/"
+      },
+      {
+        "id": "1717054606",
+        "title": "Merge Two Sorted Lists",
+        "titleSlug": "merge-two-sorted-lists",
+        "timestamp": "1753877942",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1717054606/"
+      },
+      {
+        "id": "1712778962",
+        "title": "Maximum Median Sum of Subsequences of Size 3",
+        "titleSlug": "maximum-median-sum-of-subsequences-of-size-3",
+        "timestamp": "1753585256",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1712778962/"
+      },
+      {
+        "id": "1708457437",
+        "title": "Maximum Twin Sum of a Linked List",
+        "titleSlug": "maximum-twin-sum-of-a-linked-list",
+        "timestamp": "1753273195",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1708457437/"
+      },
+      {
+        "id": "1708410519",
+        "title": "Convert Binary Number in a Linked List to Integer",
+        "titleSlug": "convert-binary-number-in-a-linked-list-to-integer",
+        "timestamp": "1753270001",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1708410519/"
+      },
+      {
+        "id": "1708396880",
+        "title": "Merge In Between Linked Lists",
+        "titleSlug": "merge-in-between-linked-lists",
+        "timestamp": "1753269068",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1708396880/"
+      },
+      {
+        "id": "1708380175",
+        "title": "Merge Nodes in Between Zeros",
+        "titleSlug": "merge-nodes-in-between-zeros",
+        "timestamp": "1753267943",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1708380175/"
+      },
+      {
+        "id": "1708280418",
+        "title": "Insert Greatest Common Divisors in Linked List",
+        "titleSlug": "insert-greatest-common-divisors-in-linked-list",
+        "timestamp": "1753261883",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1708280418/"
+      },
+      {
+        "id": "1704255823",
+        "title": "Count Number of Trapezoids I",
+        "titleSlug": "count-number-of-trapezoids-i",
+        "timestamp": "1752981520",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1704255823/"
+      },
+      {
+        "id": "1704196804",
+        "title": "Check Divisibility by Digit Sum and Product",
+        "titleSlug": "check-divisibility-by-digit-sum-and-product",
+        "timestamp": "1752979312",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1704196804/"
+      }
+    ]
+  }
+}

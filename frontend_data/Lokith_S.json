@@ -1,0 +1,218 @@
+{
+  "leetcode_id": "Lokith_S",
+  "display_name": "Lokith S",
+  "collected_at": "2025-08-02T10:11:05.651590",
+  "data": {
+    "full_profile": {
+      "username": "lokith_S",
+      "real_name": "lokith_S",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "%%",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 1.5,
+      "ranking": 1693215,
+      "reputation": 0,
+      "easy_solved": 51,
+      "medium_solved": 14,
+      "hard_solved": 2,
+      "total_solved": 67,
+      "easy_submissions": 58,
+      "medium_submissions": 30,
+      "hard_submissions": 2,
+      "total_submissions": 90,
+      "easy_acceptance_rate": 87.93103448275862,
+      "medium_acceptance_rate": 46.666666666666664,
+      "hard_acceptance_rate": 100.0,
+      "overall_acceptance_rate": 74.44444444444444,
+      "easy_completion_rate": 5.756207674943567,
+      "medium_completion_rate": 0.7411328745367919,
+      "hard_completion_rate": 0.2333722287047841,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 2,
+        "Java": 24,
+        "C": 41
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Beginner",
+      "total_solved": 67,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 51,
+          "total": 886,
+          "ratio": 76.11940298507463,
+          "completion": 5.756207674943567,
+          "acceptance_rate": 87.93103448275862
+        },
+        "medium": {
+          "solved": 14,
+          "total": 1889,
+          "ratio": 20.8955223880597,
+          "completion": 0.7411328745367919,
+          "acceptance_rate": 46.666666666666664
+        },
+        "hard": {
+          "solved": 2,
+          "total": 857,
+          "ratio": 2.9850746268656714,
+          "completion": 0.2333722287047841,
+          "acceptance_rate": 100.0
+        }
+      },
+      "overall_acceptance_rate": 74.44444444444444,
+      "strengths": {
+        "strengths": [
+          "Strong Easy problem foundation",
+          "Good Medium problem handling",
+          "Capable of Hard problems"
+        ],
+        "areas_to_improve": []
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Master Easy problems fundamentals",
+          "Practice basic data structures (Arrays, Strings)",
+          "Learn time/space complexity basics"
+        ],
+        "goal": "Solve 49 more Easy problems"
+      }
+    },
+    "heatmap": {
+      "2025-01-08": 1,
+      "2024-09-08": 10,
+      "2024-09-10": 2,
+      "2024-09-16": 10,
+      "2024-09-20": 8,
+      "2024-10-06": 4,
+      "2024-10-12": 11,
+      "2024-10-17": 11,
+      "2024-10-22": 9,
+      "2024-10-29": 4,
+      "2024-11-05": 2,
+      "2024-11-15": 11,
+      "2024-11-28": 7
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1501647773",
+        "title": "Reverse Words in a String",
+        "titleSlug": "reverse-words-in-a-string",
+        "timestamp": "1736327233",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1501647773/"
+      },
+      {
+        "id": "1464810183",
+        "title": "Subsets",
+        "titleSlug": "subsets",
+        "timestamp": "1732776851",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1464810183/"
+      },
+      {
+        "id": "1464807308",
+        "title": "Find Pivot Index",
+        "titleSlug": "find-pivot-index",
+        "timestamp": "1732776592",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1464807308/"
+      },
+      {
+        "id": "1464805538",
+        "title": "1-bit and 2-bit Characters",
+        "titleSlug": "1-bit-and-2-bit-characters",
+        "timestamp": "1732776428",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1464805538/"
+      },
+      {
+        "id": "1464804633",
+        "title": "Degree of an Array",
+        "titleSlug": "degree-of-an-array",
+        "timestamp": "1732776352",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1464804633/"
+      },
+      {
+        "id": "1464804009",
+        "title": "Longest Continuous Increasing Subsequence",
+        "titleSlug": "longest-continuous-increasing-subsequence",
+        "timestamp": "1732776291",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1464804009/"
+      },
+      {
+        "id": "1464802075",
+        "title": "Remove Duplicates from Sorted Array",
+        "titleSlug": "remove-duplicates-from-sorted-array",
+        "timestamp": "1732776111",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1464802075/"
+      },
+      {
+        "id": "1453296703",
+        "title": "Reverse Integer",
+        "titleSlug": "reverse-integer",
+        "timestamp": "1731655591",
+        "statusDisplay": "Accepted",
+        "lang": "c",
+        "url": "/submissions/detail/1453296703/"
+      },
+      {
+        "id": "1453265680",
+        "title": "Count Primes",
+        "titleSlug": "count-primes",
+        "timestamp": "1731652988",
+        "statusDisplay": "Accepted",
+        "lang": "c",
+        "url": "/submissions/detail/1453265680/"
+      },
+      {
+        "id": "1443440713",
+        "title": "Min Cost to Connect All Points",
+        "titleSlug": "min-cost-to-connect-all-points",
+        "timestamp": "1730781718",
+        "statusDisplay": "Accepted",
+        "lang": "c",
+        "url": "/submissions/detail/1443440713/"
+      }
+    ]
+  }
+}

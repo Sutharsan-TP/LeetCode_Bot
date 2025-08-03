@@ -1,0 +1,321 @@
+{
+  "leetcode_id": "Rishi1201",
+  "display_name": "Rishi 1201",
+  "collected_at": "2025-08-02T10:13:39.337465",
+  "data": {
+    "full_profile": {
+      "username": "Rishi1201",
+      "real_name": "Rishi1201",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "%%",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 2.5,
+      "ranking": 293297,
+      "reputation": 0,
+      "easy_solved": 272,
+      "medium_solved": 74,
+      "hard_solved": 5,
+      "total_solved": 351,
+      "easy_submissions": 370,
+      "medium_submissions": 154,
+      "hard_submissions": 15,
+      "total_submissions": 539,
+      "easy_acceptance_rate": 73.51351351351352,
+      "medium_acceptance_rate": 48.05194805194805,
+      "hard_acceptance_rate": 33.33333333333333,
+      "overall_acceptance_rate": 65.12059369202227,
+      "easy_completion_rate": 30.699774266365687,
+      "medium_completion_rate": 3.9174166225516145,
+      "hard_completion_rate": 0.5834305717619603,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 96,
+        "Java": 8,
+        "Python": 2,
+        "MySQL": 35,
+        "Python3": 211
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "badges": [
+        {
+          "name": "50 Days Badge 2025",
+          "icon": "https://assets.leetcode.com/static_assets/others/lg2550.png",
+          "creation_date": "2025-07-13"
+        },
+        {
+          "name": "50 Days Badge 2024",
+          "icon": "https://assets.leetcode.com/static_assets/marketing/2024-50-lg.png",
+          "creation_date": "2025-01-03"
+        }
+      ],
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Intermediate",
+      "total_solved": 351,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 272,
+          "total": 886,
+          "ratio": 77.49287749287748,
+          "completion": 30.699774266365687,
+          "acceptance_rate": 73.51351351351352
+        },
+        "medium": {
+          "solved": 74,
+          "total": 1889,
+          "ratio": 21.082621082621085,
+          "completion": 3.9174166225516145,
+          "acceptance_rate": 48.05194805194805
+        },
+        "hard": {
+          "solved": 5,
+          "total": 857,
+          "ratio": 1.4245014245014245,
+          "completion": 0.5834305717619603,
+          "acceptance_rate": 33.33333333333333
+        }
+      },
+      "overall_acceptance_rate": 65.12059369202227,
+      "strengths": {
+        "strengths": [
+          "Strong Easy problem foundation",
+          "Good Medium problem handling",
+          "Capable of Hard problems"
+        ],
+        "areas_to_improve": []
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Strengthen Medium problem solving",
+          "Learn advanced algorithms (DP, Graphs)",
+          "Start attempting Hard problems"
+        ],
+        "goal": "Solve 76 more Medium problems"
+      }
+    },
+    "heatmap": {
+      "2025-01-03": 1,
+      "2025-01-04": 3,
+      "2025-01-05": 3,
+      "2025-01-19": 3,
+      "2025-02-01": 1,
+      "2025-02-03": 3,
+      "2025-02-05": 10,
+      "2025-02-06": 15,
+      "2025-02-07": 6,
+      "2025-02-08": 4,
+      "2025-02-09": 1,
+      "2025-02-10": 3,
+      "2025-02-12": 2,
+      "2025-02-13": 1,
+      "2025-02-14": 2,
+      "2025-02-16": 2,
+      "2025-02-17": 2,
+      "2025-02-18": 3,
+      "2025-02-21": 1,
+      "2025-02-22": 4,
+      "2025-02-23": 2,
+      "2025-02-24": 1,
+      "2025-03-02": 1,
+      "2025-03-03": 2,
+      "2025-03-04": 7,
+      "2025-03-05": 2,
+      "2025-03-06": 9,
+      "2025-03-07": 2,
+      "2025-03-08": 3,
+      "2025-03-09": 1,
+      "2025-03-11": 1,
+      "2025-03-12": 3,
+      "2025-03-16": 1,
+      "2025-03-17": 3,
+      "2025-03-19": 1,
+      "2025-03-23": 2,
+      "2025-03-26": 3,
+      "2025-03-27": 2,
+      "2025-03-30": 2,
+      "2025-04-06": 2,
+      "2025-04-13": 2,
+      "2025-04-20": 3,
+      "2025-05-11": 2,
+      "2025-06-05": 1,
+      "2025-06-09": 3,
+      "2025-06-11": 3,
+      "2025-06-13": 4,
+      "2025-06-29": 2,
+      "2025-07-09": 1,
+      "2025-07-13": 4,
+      "2025-07-21": 3,
+      "2025-07-29": 1,
+      "2024-09-29": 2,
+      "2024-10-05": 2,
+      "2024-10-06": 18,
+      "2024-10-13": 17,
+      "2024-10-20": 4,
+      "2024-10-21": 13,
+      "2024-10-22": 8,
+      "2024-10-24": 8,
+      "2024-10-26": 1,
+      "2024-10-27": 3,
+      "2024-10-28": 9,
+      "2024-10-29": 4,
+      "2024-10-30": 2,
+      "2024-11-03": 5,
+      "2024-11-04": 8,
+      "2024-11-05": 8,
+      "2024-11-06": 8,
+      "2024-11-07": 25,
+      "2024-11-08": 9,
+      "2024-11-09": 10,
+      "2024-11-10": 6,
+      "2024-11-11": 13,
+      "2024-11-12": 22,
+      "2024-11-13": 4,
+      "2024-11-14": 18,
+      "2024-11-15": 3,
+      "2024-11-16": 3,
+      "2024-11-17": 5,
+      "2024-11-18": 7,
+      "2024-11-19": 12,
+      "2024-11-20": 4,
+      "2024-11-21": 3,
+      "2024-11-23": 8,
+      "2024-11-24": 6,
+      "2024-11-25": 7,
+      "2024-11-26": 8,
+      "2024-11-27": 4,
+      "2024-11-28": 7,
+      "2024-11-29": 3,
+      "2024-12-01": 2,
+      "2024-12-02": 9,
+      "2024-12-03": 10,
+      "2024-12-04": 7,
+      "2024-12-05": 21,
+      "2024-12-06": 5,
+      "2024-12-07": 1,
+      "2024-12-08": 5,
+      "2024-12-15": 14,
+      "2024-12-22": 5,
+      "2024-12-29": 4
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1715426768",
+        "title": "Permutation Sequence",
+        "titleSlug": "permutation-sequence",
+        "timestamp": "1753770622",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1715426768/"
+      },
+      {
+        "id": "1705888486",
+        "title": "Count Number of Trapezoids I",
+        "titleSlug": "count-number-of-trapezoids-i",
+        "timestamp": "1753099360",
+        "statusDisplay": "Accepted",
+        "lang": "python3",
+        "url": "/submissions/detail/1705888486/"
+      },
+      {
+        "id": "1705887529",
+        "title": "Check Divisibility by Digit Sum and Product",
+        "titleSlug": "check-divisibility-by-digit-sum-and-product",
+        "timestamp": "1753099296",
+        "statusDisplay": "Accepted",
+        "lang": "python3",
+        "url": "/submissions/detail/1705887529/"
+      },
+      {
+        "id": "1705885708",
+        "title": "Split Array by Prime Indices",
+        "titleSlug": "split-array-by-prime-indices",
+        "timestamp": "1753099177",
+        "statusDisplay": "Accepted",
+        "lang": "python3",
+        "url": "/submissions/detail/1705885708/"
+      },
+      {
+        "id": "1695887717",
+        "title": "Longest Palindromic Path in Graph",
+        "titleSlug": "longest-palindromic-path-in-graph",
+        "timestamp": "1752377263",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1695887717/"
+      },
+      {
+        "id": "1695882122",
+        "title": "Minimize Maximum Component Cost",
+        "titleSlug": "minimize-maximum-component-cost",
+        "timestamp": "1752377050",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1695882122/"
+      },
+      {
+        "id": "1695875376",
+        "title": "Process String with Special Operations II",
+        "titleSlug": "process-string-with-special-operations-ii",
+        "timestamp": "1752376796",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1695875376/"
+      },
+      {
+        "id": "1695834105",
+        "title": "Process String with Special Operations I",
+        "titleSlug": "process-string-with-special-operations-i",
+        "timestamp": "1752375316",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1695834105/"
+      },
+      {
+        "id": "1691557142",
+        "title": "Factorial Trailing Zeroes",
+        "titleSlug": "factorial-trailing-zeroes",
+        "timestamp": "1752038244",
+        "statusDisplay": "Accepted",
+        "lang": "python3",
+        "url": "/submissions/detail/1691557142/"
+      },
+      {
+        "id": "1679880273",
+        "title": "Longest Common Prefix Between Adjacent Strings After Removals",
+        "titleSlug": "longest-common-prefix-between-adjacent-strings-after-removals",
+        "timestamp": "1751166790",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1679880273/"
+      }
+    ]
+  }
+}

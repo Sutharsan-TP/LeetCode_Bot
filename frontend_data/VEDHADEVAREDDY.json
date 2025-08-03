@@ -1,0 +1,302 @@
+{
+  "leetcode_id": "VEDHADEVAREDDY",
+  "display_name": "Vedha Deva Reddy",
+  "collected_at": "2025-08-02T10:09:21.323632",
+  "data": {
+    "full_profile": {
+      "username": "VEDHADEVAREDDY",
+      "real_name": "Devareddy Vedha28",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "%%",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 2.5,
+      "ranking": 317579,
+      "reputation": 0,
+      "easy_solved": 203,
+      "medium_solved": 99,
+      "hard_solved": 32,
+      "total_solved": 334,
+      "easy_submissions": 239,
+      "medium_submissions": 124,
+      "hard_submissions": 49,
+      "total_submissions": 412,
+      "easy_acceptance_rate": 84.93723849372385,
+      "medium_acceptance_rate": 79.83870967741935,
+      "hard_acceptance_rate": 65.3061224489796,
+      "overall_acceptance_rate": 81.06796116504854,
+      "easy_completion_rate": 22.91196388261851,
+      "medium_completion_rate": 5.240868184224457,
+      "hard_completion_rate": 3.7339556592765457,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 316,
+        "Java": 2,
+        "MySQL": 13,
+        "C": 1,
+        "Bash": 2,
+        "Python3": 1
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "badges": [
+        {
+          "name": "50 Days Badge 2025",
+          "icon": "https://assets.leetcode.com/static_assets/others/lg2550.png",
+          "creation_date": "2025-06-22"
+        }
+      ],
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Intermediate",
+      "total_solved": 334,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 203,
+          "total": 886,
+          "ratio": 60.778443113772454,
+          "completion": 22.91196388261851,
+          "acceptance_rate": 84.93723849372385
+        },
+        "medium": {
+          "solved": 99,
+          "total": 1889,
+          "ratio": 29.64071856287425,
+          "completion": 5.240868184224457,
+          "acceptance_rate": 79.83870967741935
+        },
+        "hard": {
+          "solved": 32,
+          "total": 857,
+          "ratio": 9.580838323353294,
+          "completion": 3.7339556592765457,
+          "acceptance_rate": 65.3061224489796
+        }
+      },
+      "overall_acceptance_rate": 81.06796116504854,
+      "strengths": {
+        "strengths": [
+          "Strong Easy problem foundation",
+          "Good Medium problem handling",
+          "Capable of Hard problems"
+        ],
+        "areas_to_improve": []
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Strengthen Medium problem solving",
+          "Learn advanced algorithms (DP, Graphs)",
+          "Start attempting Hard problems"
+        ],
+        "goal": "Solve 51 more Medium problems"
+      }
+    },
+    "heatmap": {
+      "2025-01-05": 5,
+      "2025-01-10": 2,
+      "2025-01-11": 2,
+      "2025-01-18": 14,
+      "2025-01-20": 9,
+      "2025-01-21": 7,
+      "2025-01-26": 15,
+      "2025-01-29": 2,
+      "2025-01-31": 6,
+      "2025-02-02": 5,
+      "2025-02-04": 1,
+      "2025-02-05": 3,
+      "2025-02-06": 2,
+      "2025-02-07": 2,
+      "2025-02-08": 2,
+      "2025-02-09": 2,
+      "2025-02-10": 5,
+      "2025-02-11": 1,
+      "2025-02-12": 2,
+      "2025-02-13": 4,
+      "2025-02-14": 2,
+      "2025-02-16": 3,
+      "2025-02-17": 1,
+      "2025-02-18": 1,
+      "2025-02-21": 1,
+      "2025-02-23": 2,
+      "2025-02-24": 1,
+      "2025-03-02": 1,
+      "2025-03-05": 5,
+      "2025-03-06": 2,
+      "2025-03-07": 1,
+      "2025-03-10": 2,
+      "2025-03-12": 3,
+      "2025-03-16": 3,
+      "2025-03-17": 1,
+      "2025-03-23": 1,
+      "2025-03-24": 1,
+      "2025-03-25": 1,
+      "2025-03-26": 4,
+      "2025-03-29": 2,
+      "2025-03-30": 1,
+      "2025-04-01": 2,
+      "2025-04-06": 1,
+      "2025-04-13": 3,
+      "2025-04-20": 4,
+      "2025-04-27": 1,
+      "2025-05-24": 1,
+      "2025-05-25": 1,
+      "2025-06-01": 2,
+      "2025-06-22": 3,
+      "2025-06-27": 3,
+      "2025-06-28": 1,
+      "2025-06-29": 1,
+      "2025-07-01": 1,
+      "2025-07-05": 1,
+      "2025-07-06": 1,
+      "2025-07-13": 3,
+      "2025-07-19": 2,
+      "2025-07-20": 4,
+      "2025-07-24": 1,
+      "2025-07-27": 2,
+      "2025-07-28": 2,
+      "2025-07-29": 2,
+      "2025-07-30": 2,
+      "2024-09-29": 6,
+      "2024-10-06": 6,
+      "2024-10-13": 1,
+      "2024-10-20": 2,
+      "2024-10-27": 1,
+      "2024-11-03": 1,
+      "2024-11-10": 3,
+      "2024-11-17": 1,
+      "2024-11-24": 1,
+      "2024-11-26": 4,
+      "2024-12-01": 1,
+      "2024-12-02": 1,
+      "2024-12-08": 1,
+      "2024-12-13": 47,
+      "2024-12-14": 22,
+      "2024-12-16": 26,
+      "2024-12-17": 13,
+      "2024-12-18": 12,
+      "2024-12-20": 32,
+      "2024-12-21": 12,
+      "2024-12-22": 18,
+      "2024-12-23": 26,
+      "2024-12-30": 1
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1717151871",
+        "title": "Game Play Analysis I",
+        "titleSlug": "game-play-analysis-i",
+        "timestamp": "1753883426",
+        "statusDisplay": "Accepted",
+        "lang": "mysql",
+        "url": "/submissions/detail/1717151871/"
+      },
+      {
+        "id": "1717147369",
+        "title": "Employee Bonus",
+        "titleSlug": "employee-bonus",
+        "timestamp": "1753883207",
+        "statusDisplay": "Accepted",
+        "lang": "mysql",
+        "url": "/submissions/detail/1717147369/"
+      },
+      {
+        "id": "1715857438",
+        "title": "Count Subarrays of Length Three With a Condition",
+        "titleSlug": "count-subarrays-of-length-three-with-a-condition",
+        "timestamp": "1753797041",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1715857438/"
+      },
+      {
+        "id": "1714498758",
+        "title": "Find All Duplicates in an Array",
+        "titleSlug": "find-all-duplicates-in-an-array",
+        "timestamp": "1753705835",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1714498758/"
+      },
+      {
+        "id": "1714490877",
+        "title": "The Two Sneaky Numbers of Digitville",
+        "titleSlug": "the-two-sneaky-numbers-of-digitville",
+        "timestamp": "1753705317",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1714490877/"
+      },
+      {
+        "id": "1712763932",
+        "title": "Maximum Median Sum of Subsequences of Size 3",
+        "titleSlug": "maximum-median-sum-of-subsequences-of-size-3",
+        "timestamp": "1753584703",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1712763932/"
+      },
+      {
+        "id": "1709706838",
+        "title": "Minimum Number of Chairs in a Waiting Room",
+        "titleSlug": "minimum-number-of-chairs-in-a-waiting-room",
+        "timestamp": "1753361751",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1709706838/"
+      },
+      {
+        "id": "1704207715",
+        "title": "Check Divisibility by Digit Sum and Product",
+        "titleSlug": "check-divisibility-by-digit-sum-and-product",
+        "timestamp": "1752979713",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1704207715/"
+      },
+      {
+        "id": "1703607787",
+        "title": "Split Array by Prime Indices",
+        "titleSlug": "split-array-by-prime-indices",
+        "timestamp": "1752936275",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1703607787/"
+      },
+      {
+        "id": "1695832396",
+        "title": "Process String with Special Operations I",
+        "titleSlug": "process-string-with-special-operations-i",
+        "timestamp": "1752375257",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1695832396/"
+      }
+    ]
+  }
+}

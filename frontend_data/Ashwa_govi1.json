@@ -1,0 +1,218 @@
+{
+  "leetcode_id": "Ashwa_govi1",
+  "display_name": "Ashwa Govi1",
+  "collected_at": "2025-08-02T10:09:03.515077",
+  "data": {
+    "full_profile": {
+      "username": "Ashwa_govi1",
+      "real_name": "Ashwanthika Govindaraja",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/cI6Uk341Ms/avatar_1752585362.png",
+      "location": "%%",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 2.5,
+      "ranking": 347942,
+      "reputation": 0,
+      "easy_solved": 191,
+      "medium_solved": 108,
+      "hard_solved": 16,
+      "total_solved": 315,
+      "easy_submissions": 213,
+      "medium_submissions": 130,
+      "hard_submissions": 18,
+      "total_submissions": 361,
+      "easy_acceptance_rate": 89.67136150234741,
+      "medium_acceptance_rate": 83.07692307692308,
+      "hard_acceptance_rate": 88.88888888888889,
+      "overall_acceptance_rate": 87.25761772853186,
+      "easy_completion_rate": 21.557562076749438,
+      "medium_completion_rate": 5.717310746426681,
+      "hard_completion_rate": 1.8669778296382729,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 267,
+        "Java": 15,
+        "Python": 5,
+        "MySQL": 24,
+        "Bash": 4,
+        "Python3": 1
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Intermediate",
+      "total_solved": 315,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 191,
+          "total": 886,
+          "ratio": 60.63492063492063,
+          "completion": 21.557562076749438,
+          "acceptance_rate": 89.67136150234741
+        },
+        "medium": {
+          "solved": 108,
+          "total": 1889,
+          "ratio": 34.285714285714285,
+          "completion": 5.717310746426681,
+          "acceptance_rate": 83.07692307692308
+        },
+        "hard": {
+          "solved": 16,
+          "total": 857,
+          "ratio": 5.079365079365079,
+          "completion": 1.8669778296382729,
+          "acceptance_rate": 88.88888888888889
+        }
+      },
+      "overall_acceptance_rate": 87.25761772853186,
+      "strengths": {
+        "strengths": [
+          "Strong Easy problem foundation",
+          "Good Medium problem handling",
+          "Capable of Hard problems"
+        ],
+        "areas_to_improve": []
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Strengthen Medium problem solving",
+          "Learn advanced algorithms (DP, Graphs)",
+          "Start attempting Hard problems"
+        ],
+        "goal": "Solve 42 more Medium problems"
+      }
+    },
+    "heatmap": {
+      "2025-07-17": 31,
+      "2025-07-19": 7,
+      "2025-07-20": 2,
+      "2025-07-21": 302,
+      "2025-07-24": 7,
+      "2025-07-25": 3,
+      "2025-07-26": 1,
+      "2025-07-27": 6,
+      "2025-07-29": 1,
+      "2025-08-01": 1
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1719664548",
+        "title": "Pascal's Triangle",
+        "titleSlug": "pascals-triangle",
+        "timestamp": "1754062187",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1719664548/"
+      },
+      {
+        "id": "1715767263",
+        "title": "Smallest Number With All Set Bits",
+        "titleSlug": "smallest-number-with-all-set-bits",
+        "timestamp": "1753791993",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1715767263/"
+      },
+      {
+        "id": "1712862238",
+        "title": "Maximum Number of Subsequences After One Inserting",
+        "titleSlug": "maximum-number-of-subsequences-after-one-inserting",
+        "timestamp": "1753588321",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1712862238/"
+      },
+      {
+        "id": "1712821515",
+        "title": "Maximum Median Sum of Subsequences of Size 3",
+        "titleSlug": "maximum-median-sum-of-subsequences-of-size-3",
+        "timestamp": "1753586804",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1712821515/"
+      },
+      {
+        "id": "1712407679",
+        "title": "Positions of Large Groups",
+        "titleSlug": "positions-of-large-groups",
+        "timestamp": "1753550603",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1712407679/"
+      },
+      {
+        "id": "1711140899",
+        "title": "Maximum Unique Subarray Sum After Deletion",
+        "titleSlug": "maximum-unique-subarray-sum-after-deletion",
+        "timestamp": "1753456601",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1711140899/"
+      },
+      {
+        "id": "1709796321",
+        "title": "Count Days Without Meetings",
+        "titleSlug": "count-days-without-meetings",
+        "timestamp": "1753366807",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1709796321/"
+      },
+      {
+        "id": "1709739028",
+        "title": "Minimum Number of Chairs in a Waiting Room",
+        "titleSlug": "minimum-number-of-chairs-in-a-waiting-room",
+        "timestamp": "1753363661",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1709739028/"
+      },
+      {
+        "id": "1706310419",
+        "title": "Flipping an Image",
+        "titleSlug": "flipping-an-image",
+        "timestamp": "1753120459",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1706310419/"
+      },
+      {
+        "id": "1706309512",
+        "title": "Robot Return to Origin",
+        "titleSlug": "robot-return-to-origin",
+        "timestamp": "1753120419",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1706309512/"
+      }
+    ]
+  }
+}

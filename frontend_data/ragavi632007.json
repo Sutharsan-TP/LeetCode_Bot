@@ -1,0 +1,250 @@
+{
+  "leetcode_id": "ragavi632007",
+  "display_name": "Ragavi 632007",
+  "collected_at": "2025-08-02T10:12:16.922790",
+  "data": {
+    "full_profile": {
+      "username": "ragavi632007",
+      "real_name": "ragavi-632007",
+      "about_me": "Passionate CSE student",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "India%Tamil Nadu%Chennai",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 2.5,
+      "ranking": 143795,
+      "reputation": 0,
+      "easy_solved": 328,
+      "medium_solved": 169,
+      "hard_solved": 18,
+      "total_solved": 515,
+      "easy_submissions": 356,
+      "medium_submissions": 226,
+      "hard_submissions": 52,
+      "total_submissions": 634,
+      "easy_acceptance_rate": 92.13483146067416,
+      "medium_acceptance_rate": 74.77876106194691,
+      "hard_acceptance_rate": 34.61538461538461,
+      "overall_acceptance_rate": 81.23028391167192,
+      "easy_completion_rate": 37.020316027088036,
+      "medium_completion_rate": 8.946532556908418,
+      "hard_completion_rate": 2.100350058343057,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 7,
+        "Java": 432,
+        "MySQL": 37,
+        "JavaScript": 24,
+        "Pandas": 16
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Intermediate",
+      "total_solved": 515,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 328,
+          "total": 886,
+          "ratio": 63.689320388349515,
+          "completion": 37.020316027088036,
+          "acceptance_rate": 92.13483146067416
+        },
+        "medium": {
+          "solved": 169,
+          "total": 1889,
+          "ratio": 32.81553398058252,
+          "completion": 8.946532556908418,
+          "acceptance_rate": 74.77876106194691
+        },
+        "hard": {
+          "solved": 18,
+          "total": 857,
+          "ratio": 3.4951456310679614,
+          "completion": 2.100350058343057,
+          "acceptance_rate": 34.61538461538461
+        }
+      },
+      "overall_acceptance_rate": 81.23028391167192,
+      "strengths": {
+        "strengths": [
+          "Strong Easy problem foundation",
+          "Good Medium problem handling",
+          "Capable of Hard problems"
+        ],
+        "areas_to_improve": []
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Strengthen Medium problem solving",
+          "Learn advanced algorithms (DP, Graphs)",
+          "Start attempting Hard problems"
+        ],
+        "goal": "Solve 0 more Medium problems"
+      }
+    },
+    "heatmap": {
+      "2025-04-06": 12,
+      "2025-04-13": 4,
+      "2025-04-20": 2,
+      "2025-05-04": 3,
+      "2025-05-11": 4,
+      "2025-05-18": 2,
+      "2025-06-07": 14,
+      "2025-06-08": 23,
+      "2025-06-26": 126,
+      "2025-06-27": 99,
+      "2025-06-28": 109,
+      "2025-06-29": 152,
+      "2025-06-30": 18,
+      "2025-07-01": 1,
+      "2025-07-02": 2,
+      "2025-07-03": 1,
+      "2025-07-04": 1,
+      "2025-07-05": 2,
+      "2025-07-06": 5,
+      "2025-07-07": 1,
+      "2025-07-08": 1,
+      "2025-07-09": 1,
+      "2025-07-10": 1,
+      "2025-07-11": 1,
+      "2025-07-12": 1,
+      "2025-07-13": 11,
+      "2025-07-14": 1,
+      "2025-07-15": 2,
+      "2025-07-16": 1,
+      "2025-07-17": 3,
+      "2025-07-19": 8,
+      "2025-07-20": 4,
+      "2025-07-21": 1,
+      "2025-07-22": 1,
+      "2025-07-23": 1,
+      "2025-07-24": 1,
+      "2025-07-25": 1,
+      "2025-07-26": 1,
+      "2025-07-27": 7,
+      "2025-07-28": 1,
+      "2025-07-30": 1,
+      "2025-07-31": 1,
+      "2025-08-01": 2
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1719436818",
+        "title": "Reverse Integer",
+        "titleSlug": "reverse-integer",
+        "timestamp": "1754047530",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1719436818/"
+      },
+      {
+        "id": "1718467734",
+        "title": "Longest Common Prefix",
+        "titleSlug": "longest-common-prefix",
+        "timestamp": "1753974316",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1718467734/"
+      },
+      {
+        "id": "1717312782",
+        "title": "Add Two Numbers",
+        "titleSlug": "add-two-numbers",
+        "timestamp": "1753891559",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1717312782/"
+      },
+      {
+        "id": "1714431562",
+        "title": "Roman to Integer",
+        "titleSlug": "roman-to-integer",
+        "timestamp": "1753701189",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1714431562/"
+      },
+      {
+        "id": "1712736157",
+        "title": "Maximum Median Sum of Subsequences of Size 3",
+        "titleSlug": "maximum-median-sum-of-subsequences-of-size-3",
+        "timestamp": "1753583685",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1712736157/"
+      },
+      {
+        "id": "1712405240",
+        "title": "Valid Parentheses",
+        "titleSlug": "valid-parentheses",
+        "timestamp": "1753550486",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1712405240/"
+      },
+      {
+        "id": "1711113146",
+        "title": "Add Two Numbers",
+        "titleSlug": "add-two-numbers",
+        "timestamp": "1753455120",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1711113146/"
+      },
+      {
+        "id": "1709630332",
+        "title": "Search Insert Position",
+        "titleSlug": "search-insert-position",
+        "timestamp": "1753356549",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1709630332/"
+      },
+      {
+        "id": "1708428661",
+        "title": "Reverse Integer",
+        "titleSlug": "reverse-integer",
+        "timestamp": "1753271259",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1708428661/"
+      },
+      {
+        "id": "1707396325",
+        "title": "Two Sum",
+        "titleSlug": "two-sum",
+        "timestamp": "1753197831",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1707396325/"
+      }
+    ]
+  }
+}

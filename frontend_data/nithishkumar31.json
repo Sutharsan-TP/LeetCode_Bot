@@ -1,0 +1,303 @@
+{
+  "leetcode_id": "nithishkumar31",
+  "display_name": "Nithish Kumar 31",
+  "collected_at": "2025-08-02T10:11:34.552190",
+  "data": {
+    "full_profile": {
+      "username": "nithishkumar31",
+      "real_name": "nithishkumar31",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "%%",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 2.5,
+      "ranking": 216527,
+      "reputation": 0,
+      "easy_solved": 195,
+      "medium_solved": 209,
+      "hard_solved": 27,
+      "total_solved": 431,
+      "easy_submissions": 235,
+      "medium_submissions": 242,
+      "hard_submissions": 27,
+      "total_submissions": 504,
+      "easy_acceptance_rate": 82.97872340425532,
+      "medium_acceptance_rate": 86.36363636363636,
+      "hard_acceptance_rate": 100.0,
+      "overall_acceptance_rate": 85.51587301587301,
+      "easy_completion_rate": 22.00902934537246,
+      "medium_completion_rate": 11.064055055584966,
+      "hard_completion_rate": 3.150525087514586,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 386,
+        "Java": 24,
+        "MySQL": 13,
+        "Bash": 1,
+        "Python3": 7
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "badges": [
+        {
+          "name": "50 Days Badge 2025",
+          "icon": "https://assets.leetcode.com/static_assets/others/lg2550.png",
+          "creation_date": "2025-04-03"
+        }
+      ],
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Advanced",
+      "total_solved": 431,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 195,
+          "total": 886,
+          "ratio": 45.243619489559165,
+          "completion": 22.00902934537246,
+          "acceptance_rate": 82.97872340425532
+        },
+        "medium": {
+          "solved": 209,
+          "total": 1889,
+          "ratio": 48.49187935034803,
+          "completion": 11.064055055584966,
+          "acceptance_rate": 86.36363636363636
+        },
+        "hard": {
+          "solved": 27,
+          "total": 857,
+          "ratio": 6.2645011600928076,
+          "completion": 3.150525087514586,
+          "acceptance_rate": 100.0
+        }
+      },
+      "overall_acceptance_rate": 85.51587301587301,
+      "strengths": {
+        "strengths": [
+          "Strong Easy problem foundation",
+          "Good Medium problem handling",
+          "Capable of Hard problems"
+        ],
+        "areas_to_improve": []
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Master Hard problems consistently",
+          "Optimize solution efficiency",
+          "Participate in contests regularly"
+        ],
+        "goal": "Solve 73 more Hard problems"
+      }
+    },
+    "heatmap": {
+      "2025-01-09": 17,
+      "2025-01-10": 21,
+      "2025-01-11": 24,
+      "2025-01-12": 19,
+      "2025-01-14": 10,
+      "2025-01-21": 10,
+      "2025-01-27": 10,
+      "2025-01-28": 21,
+      "2025-02-05": 10,
+      "2025-02-06": 11,
+      "2025-02-07": 10,
+      "2025-02-08": 5,
+      "2025-02-09": 15,
+      "2025-02-10": 7,
+      "2025-02-12": 3,
+      "2025-02-13": 6,
+      "2025-02-14": 2,
+      "2025-02-15": 1,
+      "2025-02-16": 1,
+      "2025-02-17": 3,
+      "2025-02-18": 1,
+      "2025-02-20": 3,
+      "2025-02-21": 1,
+      "2025-02-22": 4,
+      "2025-02-23": 5,
+      "2025-02-24": 4,
+      "2025-02-25": 1,
+      "2025-03-02": 4,
+      "2025-03-03": 4,
+      "2025-03-04": 2,
+      "2025-03-05": 3,
+      "2025-03-06": 4,
+      "2025-03-07": 3,
+      "2025-03-08": 3,
+      "2025-03-09": 2,
+      "2025-03-10": 4,
+      "2025-03-11": 2,
+      "2025-03-12": 4,
+      "2025-03-16": 3,
+      "2025-03-17": 1,
+      "2025-03-18": 2,
+      "2025-03-19": 1,
+      "2025-03-21": 2,
+      "2025-03-23": 8,
+      "2025-03-24": 4,
+      "2025-03-25": 1,
+      "2025-03-26": 3,
+      "2025-03-27": 1,
+      "2025-04-01": 2,
+      "2025-04-03": 3,
+      "2025-04-05": 2,
+      "2025-04-12": 3,
+      "2025-04-29": 7,
+      "2025-05-03": 5,
+      "2025-05-04": 2,
+      "2025-05-05": 4,
+      "2025-05-17": 2,
+      "2025-07-01": 1,
+      "2025-07-02": 1,
+      "2025-07-03": 2,
+      "2025-07-04": 1,
+      "2025-07-05": 3,
+      "2025-07-06": 3,
+      "2025-07-13": 3,
+      "2025-07-14": 1,
+      "2025-07-19": 1,
+      "2025-07-20": 1,
+      "2025-07-26": 1,
+      "2025-07-27": 2,
+      "2025-07-30": 3,
+      "2025-08-01": 14,
+      "2025-08-02": 2,
+      "2024-10-06": 2,
+      "2024-10-27": 2,
+      "2024-11-14": 8,
+      "2024-11-15": 6,
+      "2024-11-16": 20,
+      "2024-11-17": 9,
+      "2024-11-23": 10,
+      "2024-11-24": 2,
+      "2024-11-25": 19,
+      "2024-11-28": 11,
+      "2024-11-29": 24,
+      "2024-12-01": 3,
+      "2024-12-02": 9,
+      "2024-12-03": 9,
+      "2024-12-08": 1,
+      "2024-12-19": 1,
+      "2024-12-24": 13
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1720069334",
+        "title": "Big Countries",
+        "titleSlug": "big-countries",
+        "timestamp": "1754096362",
+        "statusDisplay": "Accepted",
+        "lang": "mysql",
+        "url": "/submissions/detail/1720069334/"
+      },
+      {
+        "id": "1720068164",
+        "title": "Rearranging Fruits",
+        "titleSlug": "rearranging-fruits",
+        "timestamp": "1754096115",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1720068164/"
+      },
+      {
+        "id": "1719748533",
+        "title": "Find Minimum in Rotated Sorted Array",
+        "titleSlug": "find-minimum-in-rotated-sorted-array",
+        "timestamp": "1754066729",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1719748533/"
+      },
+      {
+        "id": "1719740717",
+        "title": "Subsets II",
+        "titleSlug": "subsets-ii",
+        "timestamp": "1754066345",
+        "statusDisplay": "Accepted",
+        "lang": "python3",
+        "url": "/submissions/detail/1719740717/"
+      },
+      {
+        "id": "1719721492",
+        "title": "Remove Duplicates from Sorted Array",
+        "titleSlug": "remove-duplicates-from-sorted-array",
+        "timestamp": "1754065360",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1719721492/"
+      },
+      {
+        "id": "1719717051",
+        "title": "Find Mode in Binary Search Tree",
+        "titleSlug": "find-mode-in-binary-search-tree",
+        "timestamp": "1754065122",
+        "statusDisplay": "Accepted",
+        "lang": "java",
+        "url": "/submissions/detail/1719717051/"
+      },
+      {
+        "id": "1719709082",
+        "title": "Maximum Product Subarray",
+        "titleSlug": "maximum-product-subarray",
+        "timestamp": "1754064700",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1719709082/"
+      },
+      {
+        "id": "1719703774",
+        "title": "Valid Phone Numbers",
+        "titleSlug": "valid-phone-numbers",
+        "timestamp": "1754064409",
+        "statusDisplay": "Accepted",
+        "lang": "bash",
+        "url": "/submissions/detail/1719703774/"
+      },
+      {
+        "id": "1719694770",
+        "title": "Sort List",
+        "titleSlug": "sort-list",
+        "timestamp": "1754063921",
+        "statusDisplay": "Accepted",
+        "lang": "python3",
+        "url": "/submissions/detail/1719694770/"
+      },
+      {
+        "id": "1719690190",
+        "title": "Best Time to Buy and Sell Stock IV",
+        "titleSlug": "best-time-to-buy-and-sell-stock-iv",
+        "timestamp": "1754063666",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1719690190/"
+      }
+    ]
+  }
+}

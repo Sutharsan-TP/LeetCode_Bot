@@ -1,0 +1,45 @@
+{
+  "total_users": 61,
+  "successful_collections": 61,
+  "failed_collections": 0,
+  "skill_level_distribution": {
+    "Intermediate": 47,
+    "Advanced": 9,
+    "Beginner": 3
+  },
+  "average_stats": {
+    "avg_total_solved": 475.10169491525426,
+    "max_total_solved": 897,
+    "min_total_solved": 2
+  },
+  "top_performers": {
+    "by_total_solved": [
+      {
+        "display_name": "Prabanjan M",
+        "leetcode_id": "prabanjanm",
+        "total_solved": 897
+      },
+      {
+        "display_name": "Nasht 123",
+        "leetcode_id": "nasht123",
+        "total_solved": 766
+      },
+      {
+        "display_name": "kuK41YJxBS",
+        "leetcode_id": "kuK41YJxBS",
+        "total_solved": 724
+      },
+      {
+        "display_name": "Sukesh 2006",
+        "leetcode_id": "sukesh-2006",
+        "total_solved": 675
+      },
+      {
+        "display_name": "Barath 80",
+        "leetcode_id": "barath80",
+        "total_solved": 675
+      }
+    ]
+  },
+  "generated_at": "2025-08-02T10:13:55.243478"
+}

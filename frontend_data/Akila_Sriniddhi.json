@@ -1,0 +1,297 @@
+{
+  "leetcode_id": "Akila_Sriniddhi",
+  "display_name": "Akila Sriniddhi",
+  "collected_at": "2025-08-02T10:08:52.734235",
+  "data": {
+    "full_profile": {
+      "username": "Akila_Sriniddhi",
+      "real_name": "Akila Sriniddhi",
+      "about_me": "sudoku, coding and many more",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "India%Tamil Nadu%Alandur",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 2.0,
+      "ranking": 700865,
+      "reputation": 0,
+      "easy_solved": 102,
+      "medium_solved": 72,
+      "hard_solved": 12,
+      "total_solved": 186,
+      "easy_submissions": 176,
+      "medium_submissions": 163,
+      "hard_submissions": 64,
+      "total_submissions": 403,
+      "easy_acceptance_rate": 57.95454545454546,
+      "medium_acceptance_rate": 44.171779141104295,
+      "hard_acceptance_rate": 18.75,
+      "overall_acceptance_rate": 46.15384615384615,
+      "easy_completion_rate": 11.512415349887133,
+      "medium_completion_rate": 3.8115404976177873,
+      "hard_completion_rate": 1.4002333722287048,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 176,
+        "MySQL": 3,
+        "Bash": 4,
+        "Python3": 3
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "badges": [
+        {
+          "name": "50 Days Badge 2025",
+          "icon": "https://assets.leetcode.com/static_assets/others/lg2550.png",
+          "creation_date": "2025-05-14"
+        }
+      ],
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Intermediate",
+      "total_solved": 186,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 102,
+          "total": 886,
+          "ratio": 54.83870967741935,
+          "completion": 11.512415349887133,
+          "acceptance_rate": 57.95454545454546
+        },
+        "medium": {
+          "solved": 72,
+          "total": 1889,
+          "ratio": 38.70967741935484,
+          "completion": 3.8115404976177873,
+          "acceptance_rate": 44.171779141104295
+        },
+        "hard": {
+          "solved": 12,
+          "total": 857,
+          "ratio": 6.451612903225806,
+          "completion": 1.4002333722287048,
+          "acceptance_rate": 18.75
+        }
+      },
+      "overall_acceptance_rate": 46.15384615384615,
+      "strengths": {
+        "strengths": [
+          "Good Medium problem handling"
+        ],
+        "areas_to_improve": [
+          "Basic problem-solving skills",
+          "Advanced problem-solving"
+        ]
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Strengthen Medium problem solving",
+          "Learn advanced algorithms (DP, Graphs)",
+          "Start attempting Hard problems"
+        ],
+        "goal": "Solve 78 more Medium problems"
+      }
+    },
+    "heatmap": {
+      "2025-01-19": 2,
+      "2025-01-23": 1,
+      "2025-01-26": 1,
+      "2025-01-28": 2,
+      "2025-01-29": 4,
+      "2025-01-31": 6,
+      "2025-02-01": 19,
+      "2025-02-02": 4,
+      "2025-02-03": 2,
+      "2025-02-06": 2,
+      "2025-02-10": 4,
+      "2025-02-11": 4,
+      "2025-02-12": 13,
+      "2025-02-14": 10,
+      "2025-02-15": 6,
+      "2025-02-20": 1,
+      "2025-02-22": 1,
+      "2025-02-23": 4,
+      "2025-02-24": 1,
+      "2025-02-28": 7,
+      "2025-03-02": 1,
+      "2025-03-03": 7,
+      "2025-03-04": 10,
+      "2025-03-05": 12,
+      "2025-03-06": 9,
+      "2025-03-07": 3,
+      "2025-03-08": 4,
+      "2025-03-09": 2,
+      "2025-03-10": 1,
+      "2025-03-11": 2,
+      "2025-03-12": 6,
+      "2025-03-13": 1,
+      "2025-03-14": 5,
+      "2025-03-16": 13,
+      "2025-03-17": 9,
+      "2025-03-18": 8,
+      "2025-03-19": 1,
+      "2025-03-20": 2,
+      "2025-03-21": 6,
+      "2025-03-23": 5,
+      "2025-03-24": 2,
+      "2025-03-25": 5,
+      "2025-03-26": 19,
+      "2025-03-27": 3,
+      "2025-03-28": 2,
+      "2025-03-30": 1,
+      "2025-04-01": 11,
+      "2025-04-06": 4,
+      "2025-04-13": 1,
+      "2025-05-13": 5,
+      "2025-05-14": 15,
+      "2025-05-15": 1,
+      "2025-05-16": 3,
+      "2025-05-17": 11,
+      "2025-05-18": 12,
+      "2025-05-19": 10,
+      "2025-05-22": 5,
+      "2025-05-23": 8,
+      "2025-05-24": 15,
+      "2025-05-25": 5,
+      "2025-05-27": 3,
+      "2025-05-29": 2,
+      "2025-05-31": 1,
+      "2025-06-08": 6,
+      "2025-06-10": 2,
+      "2025-06-11": 2,
+      "2025-06-12": 5,
+      "2025-06-22": 3,
+      "2025-07-01": 3,
+      "2025-07-02": 2,
+      "2025-07-04": 3,
+      "2025-07-05": 1,
+      "2025-07-13": 5,
+      "2025-07-19": 2,
+      "2025-07-20": 5,
+      "2025-07-27": 2,
+      "2025-08-01": 2,
+      "2024-09-29": 2,
+      "2024-10-06": 7,
+      "2024-10-13": 2,
+      "2024-10-20": 1,
+      "2024-10-27": 1,
+      "2024-12-01": 2
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1719808696",
+        "title": "Linked List Cycle",
+        "titleSlug": "linked-list-cycle",
+        "timestamp": "1754069657",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1719808696/"
+      },
+      {
+        "id": "1719781092",
+        "title": "Remove Duplicates from Sorted List",
+        "titleSlug": "remove-duplicates-from-sorted-list",
+        "timestamp": "1754068335",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1719781092/"
+      },
+      {
+        "id": "1712796872",
+        "title": "Maximum Median Sum of Subsequences of Size 3",
+        "titleSlug": "maximum-median-sum-of-subsequences-of-size-3",
+        "timestamp": "1753585908",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1712796872/"
+      },
+      {
+        "id": "1704197747",
+        "title": "Check Divisibility by Digit Sum and Product",
+        "titleSlug": "check-divisibility-by-digit-sum-and-product",
+        "timestamp": "1752979347",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1704197747/"
+      },
+      {
+        "id": "1703594310",
+        "title": "Split Array by Prime Indices",
+        "titleSlug": "split-array-by-prime-indices",
+        "timestamp": "1752935992",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1703594310/"
+      },
+      {
+        "id": "1695813820",
+        "title": "Process String with Special Operations I",
+        "titleSlug": "process-string-with-special-operations-i",
+        "timestamp": "1752374603",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1695813820/"
+      },
+      {
+        "id": "1686305472",
+        "title": "Detect Capital",
+        "titleSlug": "detect-capital",
+        "timestamp": "1751643583",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1686305472/"
+      },
+      {
+        "id": "1683949029",
+        "title": "Add Digits",
+        "titleSlug": "add-digits",
+        "timestamp": "1751466623",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1683949029/"
+      },
+      {
+        "id": "1682865263",
+        "title": "Reverse Linked List",
+        "titleSlug": "reverse-linked-list",
+        "timestamp": "1751385495",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1682865263/"
+      },
+      {
+        "id": "1682715538",
+        "title": "Swap Nodes in Pairs",
+        "titleSlug": "swap-nodes-in-pairs",
+        "timestamp": "1751377139",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1682715538/"
+      }
+    ]
+  }
+}

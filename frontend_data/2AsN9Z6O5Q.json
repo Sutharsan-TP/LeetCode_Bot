@@ -1,0 +1,223 @@
+{
+  "leetcode_id": "2AsN9Z6O5Q",
+  "display_name": "2AsN9Z6O5Q",
+  "collected_at": "2025-08-02T10:11:39.144504",
+  "data": {
+    "full_profile": {
+      "username": "2AsN9Z6O5Q",
+      "real_name": "Pebin Joseph A",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/2AsN9Z6O5Q/avatar_1750556206.png",
+      "location": "%%",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 1.0,
+      "ranking": 2303378,
+      "reputation": 0,
+      "easy_solved": 9,
+      "medium_solved": 32,
+      "hard_solved": 2,
+      "total_solved": 43,
+      "easy_submissions": 13,
+      "medium_submissions": 57,
+      "hard_submissions": 5,
+      "total_submissions": 75,
+      "easy_acceptance_rate": 69.23076923076923,
+      "medium_acceptance_rate": 56.14035087719298,
+      "hard_acceptance_rate": 40.0,
+      "overall_acceptance_rate": 57.333333333333336,
+      "easy_completion_rate": 1.0158013544018059,
+      "medium_completion_rate": 1.694017998941239,
+      "hard_completion_rate": 0.2333722287047841,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "C++": 38,
+        "Python3": 5
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Beginner",
+      "total_solved": 43,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 9,
+          "total": 886,
+          "ratio": 20.930232558139537,
+          "completion": 1.0158013544018059,
+          "acceptance_rate": 69.23076923076923
+        },
+        "medium": {
+          "solved": 32,
+          "total": 1889,
+          "ratio": 74.4186046511628,
+          "completion": 1.694017998941239,
+          "acceptance_rate": 56.14035087719298
+        },
+        "hard": {
+          "solved": 2,
+          "total": 857,
+          "ratio": 4.651162790697675,
+          "completion": 0.2333722287047841,
+          "acceptance_rate": 40.0
+        }
+      },
+      "overall_acceptance_rate": 57.333333333333336,
+      "strengths": {
+        "strengths": [
+          "Strong Easy problem foundation",
+          "Good Medium problem handling",
+          "Capable of Hard problems"
+        ],
+        "areas_to_improve": []
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Master Easy problems fundamentals",
+          "Practice basic data structures (Arrays, Strings)",
+          "Learn time/space complexity basics"
+        ],
+        "goal": "Solve 91 more Easy problems"
+      }
+    },
+    "heatmap": {
+      "2025-06-22": 1,
+      "2025-06-29": 2,
+      "2025-07-02": 8,
+      "2025-07-03": 1,
+      "2025-07-04": 1,
+      "2025-07-05": 5,
+      "2025-07-06": 15,
+      "2025-07-07": 3,
+      "2025-07-08": 4,
+      "2025-07-09": 3,
+      "2025-07-13": 4,
+      "2025-07-18": 2,
+      "2025-07-19": 4,
+      "2025-07-20": 3,
+      "2025-07-22": 3,
+      "2025-07-27": 5,
+      "2025-07-30": 3,
+      "2025-07-31": 5,
+      "2025-08-01": 3
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1719390818",
+        "title": "Subarray Sum Equals K",
+        "titleSlug": "subarray-sum-equals-k",
+        "timestamp": "1754044246",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1719390818/"
+      },
+      {
+        "id": "1719261389",
+        "title": "Pascal's Triangle",
+        "titleSlug": "pascals-triangle",
+        "timestamp": "1754035602",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1719261389/"
+      },
+      {
+        "id": "1719253229",
+        "title": "Shuffle the Array",
+        "titleSlug": "shuffle-the-array",
+        "timestamp": "1754034942",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1719253229/"
+      },
+      {
+        "id": "1718133071",
+        "title": "Rotate Image",
+        "titleSlug": "rotate-image",
+        "timestamp": "1753953846",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1718133071/"
+      },
+      {
+        "id": "1718111155",
+        "title": "Longest Consecutive Sequence",
+        "titleSlug": "longest-consecutive-sequence",
+        "timestamp": "1753952558",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1718111155/"
+      },
+      {
+        "id": "1717045958",
+        "title": "Maximum Points You Can Obtain from Cards",
+        "titleSlug": "maximum-points-you-can-obtain-from-cards",
+        "timestamp": "1753877379",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1717045958/"
+      },
+      {
+        "id": "1717012335",
+        "title": "Online Stock Span",
+        "titleSlug": "online-stock-span",
+        "timestamp": "1753875101",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1717012335/"
+      },
+      {
+        "id": "1717010406",
+        "title": "Remove K Digits",
+        "titleSlug": "remove-k-digits",
+        "timestamp": "1753874975",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1717010406/"
+      },
+      {
+        "id": "1712771745",
+        "title": "Maximum Median Sum of Subsequences of Size 3",
+        "titleSlug": "maximum-median-sum-of-subsequences-of-size-3",
+        "timestamp": "1753584994",
+        "statusDisplay": "Accepted",
+        "lang": "python3",
+        "url": "/submissions/detail/1712771745/"
+      },
+      {
+        "id": "1707185959",
+        "title": "Subsets",
+        "titleSlug": "subsets",
+        "timestamp": "1753186582",
+        "statusDisplay": "Accepted",
+        "lang": "cpp",
+        "url": "/submissions/detail/1707185959/"
+      }
+    ]
+  }
+}

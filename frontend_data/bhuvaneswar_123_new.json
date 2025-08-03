@@ -1,0 +1,132 @@
+{
+  "leetcode_id": "bhuvaneswar_123_new",
+  "display_name": "Bhuvaneswar 123 New",
+  "collected_at": "2025-08-02T10:11:09.760160",
+  "data": {
+    "full_profile": {
+      "username": "bhuvaneswar_123_new",
+      "real_name": "bhuvaneswar_123_new",
+      "about_me": "",
+      "avatar_url": "https://assets.leetcode.com/users/default_avatar.jpg",
+      "location": "%%",
+      "country": null,
+      "company": null,
+      "school": null,
+      "websites": [],
+      "github_url": "",
+      "twitter_url": "",
+      "linkedin_url": "",
+      "skill_tags": [],
+      "star_rating": 0.5,
+      "ranking": 5000001,
+      "reputation": 0,
+      "easy_solved": 0,
+      "medium_solved": 2,
+      "hard_solved": 0,
+      "total_solved": 2,
+      "easy_submissions": 0,
+      "medium_submissions": 6,
+      "hard_submissions": 0,
+      "total_submissions": 6,
+      "easy_acceptance_rate": 0,
+      "medium_acceptance_rate": 33.33333333333333,
+      "hard_acceptance_rate": 0,
+      "overall_acceptance_rate": 33.33333333333333,
+      "easy_completion_rate": 0.0,
+      "medium_completion_rate": 0.10587612493382743,
+      "hard_completion_rate": 0.0,
+      "easy_total": 886,
+      "medium_total": 1889,
+      "hard_total": 857,
+      "total_available": 3632,
+      "language_stats": {
+        "Python3": 2
+      },
+      "tag_stats": {
+        "advanced": {},
+        "intermediate": {},
+        "fundamental": {}
+      },
+      "upcoming_badges": []
+    },
+    "difficulty_analysis": {
+      "skill_level": "Beginner",
+      "total_solved": 2,
+      "difficulty_distribution": {
+        "easy": {
+          "solved": 0,
+          "total": 886,
+          "ratio": 0.0,
+          "completion": 0.0,
+          "acceptance_rate": 0
+        },
+        "medium": {
+          "solved": 2,
+          "total": 1889,
+          "ratio": 100.0,
+          "completion": 0.10587612493382743,
+          "acceptance_rate": 33.33333333333333
+        },
+        "hard": {
+          "solved": 0,
+          "total": 857,
+          "ratio": 0.0,
+          "completion": 0.0,
+          "acceptance_rate": 0
+        }
+      },
+      "overall_acceptance_rate": 33.33333333333333,
+      "strengths": {
+        "strengths": [],
+        "areas_to_improve": [
+          "Basic problem-solving skills",
+          "Medium difficulty algorithms",
+          "Advanced problem-solving"
+        ]
+      },
+      "recommendations": {
+        "focus_areas": [
+          "Master Easy problems fundamentals",
+          "Practice basic data structures (Arrays, Strings)",
+          "Learn time/space complexity basics"
+        ],
+        "goal": "Solve 100 more Easy problems"
+      }
+    },
+    "heatmap": {
+      "2025-07-27": 6
+    },
+    "consistency_stats": {
+      "total_days_active": 0,
+      "total_submissions": 0,
+      "current_streak": 0,
+      "max_streak": 0,
+      "recent_activity": {
+        "last_7_days": 0,
+        "last_30_days": 0
+      },
+      "consistency_score": 0.0,
+      "avg_submissions_per_active_day": 0.0
+    },
+    "recent_submissions": [
+      {
+        "id": "1712870376",
+        "title": "Maximum Number of Subsequences After One Inserting",
+        "titleSlug": "maximum-number-of-subsequences-after-one-inserting",
+        "timestamp": "1753588617",
+        "statusDisplay": "Accepted",
+        "lang": "python3",
+        "url": "/submissions/detail/1712870376/"
+      },
+      {
+        "id": "1712791308",
+        "title": "Maximum Median Sum of Subsequences of Size 3",
+        "titleSlug": "maximum-median-sum-of-subsequences-of-size-3",
+        "timestamp": "1753585711",
+        "statusDisplay": "Accepted",
+        "lang": "python3",
+        "url": "/submissions/detail/1712791308/"
+      }
+    ]
+  }
+}
