@@ -294,7 +294,7 @@ async def show_progress(ctx, days: int = 30):
         )
         await message.edit(embed=embed)
 
-@bot.command(name='heatmap')
+@bot.command(name='heatmap2')
 async def generate_enhanced_heatmap(ctx, year: int = None):
     """Generate comprehensive heatmap with daily/weekly analysis"""
     discord_id = ctx.author.id

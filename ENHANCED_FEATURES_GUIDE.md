@@ -5,12 +5,14 @@
 ### 📊 Enhanced Analytics Commands
 
 1. **`.progress [days]`** (Default: 30 days)
+
    - Shows detailed daily progress analysis
    - Difficulty breakdown (Easy/Medium/Hard)
    - Recent activity trends
    - Consistency scoring
 
 2. **`.heatmap [year]`** (Default: current year)
+
    - Comprehensive heatmap with 6 visualizations:
      - Main yearly activity heatmap
      - Weekly summary bar chart
@@ -20,6 +22,7 @@
      - Weekly consistency pattern
 
 3. **`.skillprofile [username]`** (Default: your registered username)
+
    - Complete skill assessment
    - Strength/weakness identification
    - Learning velocity calculation
@@ -27,6 +30,7 @@
    - Estimated contest rating
 
 4. **`.classanalytics`**
+
    - Group performance overview
    - Top performers leaderboard
    - Students needing support
@@ -82,6 +86,7 @@
 ### For Individual Users:
 
 1. **Track Your Progress**:
+
    ```
    .progress 30        # Last 30 days analysis
    .skillprofile       # Your skill assessment
@@ -95,6 +100,7 @@
 ### For Class/Group Admins:
 
 1. **Monitor Class Performance**:
+
    ```
    .classanalytics     # Group overview
    .heatmap 2025       # Individual deep dives
@@ -108,6 +114,7 @@
 ### For Data Management:
 
 1. **Keep Data Synced**:
+
    ```
    .sync               # Manual synchronization
    ```
@@ -119,18 +126,21 @@
 ## Benefits of Enhanced System
 
 ### ✅ For Students:
+
 - **Detailed Progress Tracking**: Know exactly where you stand
 - **Personalized Recommendations**: Get specific advice for improvement
 - **Visual Progress**: See your journey with beautiful charts
 - **Motivation**: Track streaks, consistency, and improvement
 
 ### ✅ For Instructors:
+
 - **Class Overview**: Monitor group progress at a glance
 - **Individual Insights**: Deep dive into each student's performance
 - **Support Identification**: Find who needs help and who can help others
 - **Data-Driven Decisions**: Make informed curriculum adjustments
 
 ### ✅ For Developers:
+
 - **Scalable Architecture**: Handles growth with cloud database
 - **Real-time Updates**: Live sync between Discord and web dashboard
 - **Advanced Analytics**: ML-like insights from simple data

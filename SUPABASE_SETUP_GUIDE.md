@@ -1,7 +1,9 @@
 # 🚀 LeetCode Analytics with Supabase - Complete Setup Guide
 
 ## 📋 Overview
+
 This guide will help you set up a modern LeetCode analytics dashboard with:
+
 - **Supabase** backend with PostgreSQL database
 - **Next.js 14** frontend with TypeScript
 - **Framer Motion** animations
@@ -9,6 +11,7 @@ This guide will help you set up a modern LeetCode analytics dashboard with:
 - **Tailwind CSS** for styling
 
 ## 🛠️ Prerequisites
+
 - Node.js 18+ installed
 - Git installed
 - Supabase account (free tier available)
@@ -19,6 +22,7 @@ This guide will help you set up a modern LeetCode analytics dashboard with:
 ## 📊 Step 1: Supabase Setup
 
 ### 1.1 Create Supabase Project
+
 1. Go to [supabase.com](https://supabase.com) and sign up/login
 2. Click "New Project"
 3. Choose your organization
@@ -28,6 +32,7 @@ This guide will help you set up a modern LeetCode analytics dashboard with:
 7. Click "Create new project"
 
 ### 1.2 Set up Database Schema
+
 1. Go to your Supabase dashboard
 2. Navigate to **SQL Editor** in the left sidebar
 3. Copy the entire content from `supabase_schema.sql`
@@ -35,6 +40,7 @@ This guide will help you set up a modern LeetCode analytics dashboard with:
 5. This will create all tables, indexes, and functions
 
 ### 1.3 Get API Keys
+
 1. Go to **Settings** > **API** in your Supabase dashboard
 2. Copy the **Project URL** and **anon public key**
 3. Save these for later use
@@ -56,6 +62,7 @@ pip install asyncio-throttle
 ## 🔄 Step 3: Data Migration
 
 ### 3.1 Configure Migration Script
+
 1. Open `supabase_migrator.py`
 2. Replace these placeholders:
    ```python
@@ -64,11 +71,13 @@ pip install asyncio-throttle
    ```
 
 ### 3.2 Run Data Migration
+
 ```bash
 python supabase_migrator.py
 ```
 
 This will:
+
 - ✅ Import all 61 users
 - ✅ Upload user statistics
 - ✅ Import skill analysis
@@ -82,6 +91,7 @@ This will:
 ## 🌐 Step 4: Next.js Frontend Setup
 
 ### 4.1 Create Next.js Project
+
 ```bash
 # Navigate to your desired location
 cd "C:\Users\sudhu\OneDrive\Desktop\Department Projects"
@@ -94,6 +104,7 @@ cd leetcode-analytics-dashboard
 ```
 
 ### 4.2 Install Dependencies
+
 ```bash
 # Install required packages
 npm install @supabase/supabase-js @tanstack/react-query framer-motion lucide-react recharts date-fns clsx tailwind-merge vaul
@@ -103,13 +114,16 @@ npm install -D @tailwindcss/typography
 ```
 
 ### 4.3 Environment Configuration
+
 Create `.env.local` in your project root:
+
 ```env
 NEXT_PUBLIC_SUPABASE_URL=YOUR_SUPABASE_URL
 NEXT_PUBLIC_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
 ```
 
 ### 4.4 Copy Generated Files
+
 Copy these files from the Discord bot folder to your Next.js project:
 
 1. **`supabase_client.ts`** → `src/lib/supabase.ts`
@@ -120,63 +134,64 @@ Copy these files from the Discord bot folder to your Next.js project:
 6. **`TopLanguagesChart.tsx`** → `src/components/TopLanguagesChart.tsx`
 
 ### 4.5 Update App Layout
-Replace `src/app/layout.tsx`:
-```tsx
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
-import './globals.css'
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { Providers } from './providers'
 
-const inter = Inter({ subsets: ['latin'] })
+Replace `src/app/layout.tsx`:
+
+```tsx
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import "./globals.css";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { Providers } from "./providers";
+
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'LeetCode Analytics Dashboard',
-  description: 'Comprehensive analytics dashboard for LeetCode user statistics',
-}
+  title: "LeetCode Analytics Dashboard",
+  description: "Comprehensive analytics dashboard for LeetCode user statistics",
+};
 
 export default function RootLayout({
   children,
 }: {
-  children: React.ReactNode
+  children: React.ReactNode;
 }) {
   return (
     <html lang="en">
       <body className={inter.className}>
-        <Providers>
-          {children}
-        </Providers>
+        <Providers>{children}</Providers>
       </body>
     </html>
-  )
+  );
 }
 ```
 
 ### 4.6 Create Providers
-Create `src/app/providers.tsx`:
-```tsx
-'use client'
 
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { useState } from 'react'
+Create `src/app/providers.tsx`:
+
+```tsx
+"use client";
+
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { useState } from "react";
 
 export function Providers({ children }: { children: React.ReactNode }) {
   const [queryClient] = useState(
-    () => new QueryClient({
-      defaultOptions: {
-        queries: {
-          staleTime: 60 * 1000, // 1 minute
-          refetchOnWindowFocus: false,
+    () =>
+      new QueryClient({
+        defaultOptions: {
+          queries: {
+            staleTime: 60 * 1000, // 1 minute
+            refetchOnWindowFocus: false,
+          },
         },
-      },
-    })
-  )
+      })
+  );
 
   return (
-    <QueryClientProvider client={queryClient}>
-      {children}
-    </QueryClientProvider>
-  )
+    <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
+  );
 }
 ```
 
@@ -185,7 +200,9 @@ export function Providers({ children }: { children: React.ReactNode }) {
 ## 🎨 Step 5: Advanced Features
 
 ### 5.1 User Detail Pages
+
 Create `src/app/users/[id]/page.tsx` for individual user details with:
+
 - Detailed statistics
 - Activity heatmap calendar
 - Progress charts
@@ -193,14 +210,18 @@ Create `src/app/users/[id]/page.tsx` for individual user details with:
 - Language breakdown
 
 ### 5.2 Leaderboards
+
 Create `src/app/leaderboard/page.tsx` with:
+
 - Top performers by problems solved
 - Streak leaderboards
 - Recent activity rankings
 - Skill level comparisons
 
 ### 5.3 Analytics Dashboard
+
 Create `src/app/analytics/page.tsx` with:
+
 - Department-wide statistics
 - Progress trends over time
 - Comparative analysis
@@ -292,6 +313,7 @@ leetcode-analytics-dashboard/
 ## 📞 Support
 
 If you encounter any issues:
+
 1. Check the browser console for errors
 2. Verify Supabase connection in Network tab
 3. Ensure all environment variables are set
