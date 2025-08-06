@@ -1,7 +1,6 @@
 # LeetCode Analytics Frontend - Complete Setup Guide
 
 ## Prerequisites
-
 - Node.js 18+ installed
 - Git installed
 - VS Code (recommended)
@@ -41,7 +40,7 @@ Copy these files from the Discord bot folder to your Next.js project:
 Create `src/app/page.tsx`:
 
 ```tsx
-import Dashboard from "@/components/Dashboard";
+import Dashboard from '@/components/Dashboard';
 
 export default function Home() {
   return <Dashboard />;
@@ -51,15 +50,15 @@ export default function Home() {
 ### 5. Update `src/app/layout.tsx`:
 
 ```tsx
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import "./globals.css";
+import type { Metadata } from 'next';
+import { Inter } from 'next/font/google';
+import './globals.css';
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: "LeetCode Analytics Dashboard",
-  description: "Analytics dashboard for LeetCode user statistics",
+  title: 'LeetCode Analytics Dashboard',
+  description: 'Analytics dashboard for LeetCode user statistics',
 };
 
 export default function RootLayout({
@@ -69,9 +68,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body
-        className={`${inter.className} bg-gradient-to-br from-gray-900 via-black to-purple-900 min-h-screen`}
-      >
+      <body className={`${inter.className} bg-gradient-to-br from-gray-900 via-black to-purple-900 min-h-screen`}>
         {children}
       </body>
     </html>
@@ -82,7 +79,6 @@ export default function RootLayout({
 ### 6. Copy the collected data:
 
 Once data collection is complete, copy:
-
 - `users_analytics.json` from Discord bot folder to `public/users_analytics.json` in Next.js project
 
 ### 7. Run the development server:
@@ -125,7 +121,6 @@ leetcode-analytics/
 ## Data Collection Status
 
 The data collector is currently running and gathering:
-
 - `.da` (Difficulty Analysis)
 - `.fp` (Full Profile)
 - `.heatmap` (Activity Heatmap)
@@ -136,7 +131,6 @@ Progress will be saved to `users_analytics.json` when complete.
 ## Troubleshooting
 
 If you encounter issues:
-
 1. Ensure Node.js 18+ is installed
 2. Delete `node_modules` and `package-lock.json`, then run `npm install`
 3. Check that all files are copied to correct locations

@@ -6,7 +6,7 @@ A Next.js frontend for displaying comprehensive LeetCode analytics for multiple 
 
 - 📊 **Difficulty Analysis** - Skill progression and problem distribution
 - 🔥 **Heatmap Visualization** - GitHub-style submission calendar
-- 📈 **Consistency Stats** - Streaks and activity patterns
+- 📈 **Consistency Stats** - Streaks and activity patterns  
 - 👤 **Full Profiles** - Comprehensive user analytics
 - 🏆 **Leaderboards** - Rankings by various metrics
 - 📱 **Responsive Design** - Works on all devices
@@ -14,7 +14,6 @@ A Next.js frontend for displaying comprehensive LeetCode analytics for multiple 
 ## Data Sources
 
 This dashboard displays data collected from LeetCode for users listed in `users.json`:
-
 - Difficulty Analysis (`.da` command data)
 - Consistency Statistics (streak calculations)
 - Submission Heatmaps (calendar visualization)
@@ -23,27 +22,23 @@ This dashboard displays data collected from LeetCode for users listed in `users.
 ## Setup Instructions
 
 1. **Create new folder for Next.js project:**
-
    ```bash
    mkdir leetcode-dashboard
    cd leetcode-dashboard
    ```
 
 2. **Initialize Next.js project:**
-
    ```bash
    npx create-next-app@latest . --typescript --tailwind --eslint --app
    ```
 
 3. **Install additional dependencies:**
-
    ```bash
    npm install recharts @heroicons/react clsx date-fns
    npm install -D @types/node
    ```
 
 4. **Copy data files:**
-
    - Copy `frontend_data/` folder from Discord bot project
    - Place in `public/data/` directory
 
@@ -53,7 +48,6 @@ This dashboard displays data collected from LeetCode for users listed in `users.
    ```
 
 ## File Structure
-
 ```
 leetcode-dashboard/
 ├── app/
@@ -97,7 +91,6 @@ leetcode-dashboard/
 ## Data Collection
 
 Data is collected from your Discord bot using `data_collector.py` which:
-
 1. Fetches data for all users in `users.json`
 2. Generates individual JSON files for each user
 3. Creates combined data file for the frontend
